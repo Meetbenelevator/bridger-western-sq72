@@ -1,4 +1,4 @@
-#  
+#  Experience bridger western like never before with bridger western Script exclusive, the #1 Script. Includes private server access and one-hit kill
 
 
 
